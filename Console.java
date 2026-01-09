@@ -9,6 +9,7 @@ public class Console {
     }
 
     public static float readInput(String prompt, int lowLimit, int highLimit,String errorMessage ) {
+        Float input;
         while (true) {
             System.out.print(prompt);
 
