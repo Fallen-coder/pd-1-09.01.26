@@ -14,7 +14,7 @@ public class Console {
             try {
                 input = scanner.nextFloat();
 
-                if (input >= highLimit && input <= lowLimit)
+                if (input >= lowLimit && input <= highLimit)
                     break;
 
                 System.out.print(errorMessage);
