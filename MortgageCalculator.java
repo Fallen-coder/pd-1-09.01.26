@@ -27,6 +27,7 @@ public class MortgageCalculator {
     // https://www.luminor.lv/lv/privatpersonam/hipotekara-kredita-kalkulators
     public double calculate() {
         double monthlyMortgagePayment = this.credit * (getMonthlyRate() * getFutureValueInterestFactor()) / (getFutureValueInterestFactor() - 1);
-        Math.round(monthlyMortgagePayment * 100d) / 100d; // two digits after the decimal point
+        monthlyMortgagePayment = Math.round(monthlyMortgagePayment * 100d) / 100d; // two digits after the decimal point
+        return monthlyMortgagePayment;
     }
 }

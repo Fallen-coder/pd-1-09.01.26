@@ -15,13 +15,12 @@ public class Main {
                 "Ievadiet periodu gados: ", 1, 30, "Periodam jābūt robežās no 1 līdz 30\n"
             );
 
-            var mortgageCalculator = new MortgageCalculator();
-            System.out.println("Ikmēneša maksājums: " + mortgageCalculator.calculate(totalCreditSum, yearlyPercentageRate, years) + " EUR");
+            var mortgageCalculator = new MortgageCalculator(totalCreditSum, yearlyPercentageRate, years);
+            System.out.println("Ikmēneša maksājums: " + mortgageCalculator.calculate() + " EUR");
 
             if (Console.readInput("Vai vēlaties turpināt? Jā[1]/Nē[0]: ") == 0)
                 break;
         }
 
-        return mortgageCalculator;
     }
 }
