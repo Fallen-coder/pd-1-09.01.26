@@ -2,6 +2,7 @@ import java.util.InputMismatchException;
 import java.util.Scanner;
 
 public class Console {
+    static Scanner scanner = new Scanner(System.in);
     public static float readInput(String prompt) {
         System.out.print(prompt);
         return scanner.nextFloat();
