@@ -23,7 +23,9 @@ public class MortgageCalculator {
     }
 
     private double getFutureValueInterestFactor() {
-        Math.pow((1 + getMonthlyRate()), getMonths());
+        double fun = Math.pow((1 + getMonthlyRate()), getMonths());
+        return fun;
+
     }
 
     // https://www.luminor.lv/lv/privatpersonam/hipotekara-kredita-kalkulators
