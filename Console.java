@@ -7,7 +7,7 @@ public class Console {
         return scanner.nextFloat();
     }
 
-    public static float readInput(String prompt, int lowLimit, int highLimit) {
+    public static float readInput(String prompt, int lowLimit, int highLimit,String errorMessage ) {
         while (true) {
             System.out.print(prompt);
 
